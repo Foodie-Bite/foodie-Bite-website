@@ -70,7 +70,7 @@ body {
 
 .green-caption {
     font-size: 4rem;
-    color: #48a860;
+    color: rgb(97, 211, 124);
     font-weight: 100;
 }
 
@@ -87,7 +87,7 @@ body {
 .cta {
     font-size: 0.9rem;
     color: white;
-    background-color: #48a860;
+    background-color: rgb(97, 211, 124);
     margin-top: 2%;
     padding: 1.2% 2%;
     border: none;
